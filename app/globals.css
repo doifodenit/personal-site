@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+/* Light Theme - Grey & Greenish Blue */
+:root {
+  --background: #f8f9fa;
+  --foreground: #1a1f2e;
+  --accent: #2d7a7a;
+  --accent-hover: #236666;
+  --accent-light: #4a9d9d;
+  --muted: #6b7280;
+  --muted-light: #9ca3af;
+  --border: #e5e7eb;
+  --card-bg: #ffffff;
+  --card-border: #e5e7eb;
+  --section-bg: #f1f5f9;
+}
+
+/* Dark Theme - Grey & Greenish Blue */
+.dark {
+  --background: #0f1419;
+  --foreground: #e2e8f0;
+  --accent: #4a9d9d;
+  --accent-hover: #5fb3b3;
+  --accent-light: #6bc4c4;
+  --muted: #94a3b8;
+  --muted-light: #64748b;
+  --border: #1e293b;
+  --card-bg: #1e293b;
+  --card-border: #334155;
+  --section-bg: #0f172a;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-inter);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-inter), system-ui, sans-serif;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+* {
+  scroll-behavior: smooth;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--background);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--muted);
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent);
+}
+
+/* Contact card hover effect */
+.contact-card {
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.contact-card:hover {
+  border-color: var(--accent) !important;
+}
